@@ -51,8 +51,8 @@ Rectangle {
                 }
                 
                 Image {
-                    source: "root:modules/bar/images/urgent.png"
-                    opacity: modelData.urgent ? 100 : 0
+                    source: "root:modules/bar/images/fullscreen.png"
+                    opacity: modelData.hasFullscreen ? 100 : 0
                 }
                 
                 Image {

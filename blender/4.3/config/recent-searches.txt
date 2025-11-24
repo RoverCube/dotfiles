@@ -1,11 +1,9 @@
 Deform ▸ Armature
    Sprite-0001.png
-   Material.005
    Material.006
 Utilities ▸ Vector ▸ Vector Curves
 Mesh ▸ Operations ▸ Mesh to Points
 Group ▸ Toon Shader
-Grease Pencil ▸ Empty
   Area
 Geometry ▸ Operations ▸ Separate Geometry
 Output ▸ Group Output
@@ -39,7 +37,6 @@ Deform ▸ Displace
    Texture
 Generate ▸ Decimate
 Deform ▸ Smooth
-Texture ▸ Brick Texture
 Vector ▸ Vector Transform
 Grease Pencil ▸ Scene Line Art
   LineStyle
@@ -55,18 +52,14 @@ Input ▸ Particle Info
 Layout ▸ Frame
 Converter ▸ Wavelength
 Vector Rotate ▸ Vector
-Texture ▸ Voronoi Texture
 Texture ▸ Multiple Images
 Texture ▸ Magic Texture
    Consepts.png
-Vector ▸ Mapping
-Input ▸ Texture Coordinate
    sunrise.exr
  0 Material.001
 Color ▸ Invert Color
    Pommel
 Input ▸ Layer Weight
-Texture ▸ Environment Texture
 Volume ▸ Empty
 Empty ▸ Arrows
 Layer.001
@@ -160,14 +153,11 @@ Group ▸ Group Output
 Point ▸ Points to Curves
 Curve ▸ Primitives ▸ Curve Line
 Attribute ▸ Domain Size
-Input ▸ Scene ▸ Scene Time
 Curve ▸ Operations ▸ Subdivide Curve
 Point ▸ Points
 Vector Math ▸ Distance
-Utilities ▸ Color ▸ Color Ramp
 0 Geometry Nodes
 Curve ▸ Path
-Mesh ▸ Operations ▸ Extrude Mesh
 Mesh ▸ Operations ▸ Flip Faces
 Material ▸ Set Material
 Mesh ▸ Monkey
@@ -195,7 +185,6 @@ Converter ▸ Combine Color
 Group ▸ Shader
 Input ▸ Attribute
 Empty ▸ Sphere
-Texture ▸ Noise Texture
 Utilities ▸ Vector ▸ Combine XYZ
 Mesh ▸ UV ▸ UV Unwrap
 Face ▸sharp_face|Boolean
@@ -207,7 +196,6 @@ Converter ▸ Blackbody
    Material
  0 Material.002
    Outline
-Shader ▸ Diffuse BSDF
 Converter ▸ Separate XYZ
 Group ▸ Group Input
 Group ▸ NodeGroup
@@ -221,9 +209,7 @@ Group
   Arms.002
 Deform ▸ Simple Deform
 Deform ▸ Lattice
-   White
 Curve ▸ Primitives ▸ Curve Circle
-Generate ▸ Skin
 Input ▸ Scene ▸ Active Camera
 Instances ▸ Instance Scale
 Geometry ▸ Operations ▸ Transform Geometry
@@ -240,21 +226,16 @@ Armature ▸ Single Bone
 Empty ▸ Image
 Deform ▸ Surface Deform
 Deform ▸ Shrinkwrap
-   Material.001
 Input ▸ Geometry
 Shader ▸ Transparent BSDF
-Input ▸ Camera Data
 Shader ▸ Glossy BSDF
-Converter ▸ Separate Color
    RobotSkin Base Color
    EyesExpresiones
 Input ▸ UV Map
 Converter ▸ Vector Math
 Converter ▸ Combine XYZ
 Texture ▸ Wave Texture
-Converter ▸ Math
 Input ▸ Value
-Color ▸ Mix Color
    2025-10-17-163217_hyprshot.png
    FaceScreem
    ClankerSkin.png
@@ -294,20 +275,16 @@ DEF-InnerArm.R.001
 Eyes
   Armature
 Mouth
-Generate ▸ Mirror
-Input ▸ RGB
 Group ▸ SickCloo
    SwordB
    Blue
    SwordA
    Untitled
-Texture ▸ Image Texture
    HumanSkin
    Sword
    Untitled.002
   Icosphere
 Converter ▸ Mix
-Converter ▸ Shader to RGB
 Shader ▸ Emission
 Shader ▸ Mix Shader
   Text.001
@@ -317,7 +294,6 @@ Curve ▸ Operations ▸ Curve to Mesh
   3
 Utilities ▸ Math ▸ Boolean Math
 Input ▸ Scene ▸ Collection Info
-   Collection
 Instances ▸ Instance on Points
 Mesh ▸ Primitives ▸ Cube
   Geometry Nodes
@@ -325,9 +301,6 @@ Mesh ▸ Primitives ▸ Cube
    TEXt
 Mesh ▸ Primitives ▸ Grid
 Curve ▸ Operations ▸ Merge Layers
-Input ▸ Constant ▸ Value
-Geometry ▸ Write ▸ Set Position
-Simulation ▸ Simulation
 Geometry ▸ Sample ▸ Sample Index
 Geometry ▸ Read ▸ ID
 Utilities ▸ Vector ▸ Separate XYZ
@@ -335,29 +308,20 @@ Geometry ▸ Read ▸ Named Attribute
 Attribute ▸ Store Named Attribute
 SEX
 Point ▸SEX|Vector
-Input ▸ Constant ▸ Vector
-Utilities ▸ Vector ▸ Vector Math
-Input ▸ Scene ▸ Self Object
-Geometry ▸ Read ▸ Position
 Group ▸ Geometry Nodes
   Geometry Nodes.002
 Geometry ▸ Operations ▸ Merge by Distance
 Geometry ▸ Read ▸ Index
-Utilities ▸ Math ▸ Math
-Generate ▸ Bevel
 Shader ▸ Translucent BSDF
-Add ▸ Camera
 Light ▸ Point
    Material.002
 Generate ▸ Solidify
   Text
 Generate ▸ Boolean
   R3
-Generate ▸ Array
   Geometry Nodes.001
   Inside
   1.25x1-R1-C
-Input ▸ Scene ▸ Object Info
 Input ▸ Constant ▸ Boolean
 Mesh ▸ Operations ▸ Mesh Boolean
 Mesh ▸ Operations ▸ Triangulate
@@ -367,3 +331,60 @@ Mesh ▸ Operations ▸ Triangulate
   Text-R1
 
 Add ▸ Text
+Shader ▸ Diffuse BSDF
+Converter ▸ Shader to RGB
+ 0 Top
+Generate ▸ Bevel
+Generate ▸ Mirror
+   BLu.001
+Grease Pencil ▸ Empty
+Generate ▸ Array
+   bg
+Light ▸ Area
+Texture ▸ Environment Texture
+Filter ▸ Kuwahara
+Group ▸ Theng
+Texture ▸ Brick Texture
+   Material.004
+F 0000_REST_POSE
+  0024_Trot_180
+  0026_Trot_270
+  AUX_AK47_AimUpAdditive
+  AUX_AK47_AimDownAdditive
+  1042_AK47_AUX_TorsoTurn
+  1042_AK47_AUX_RootCounterTurn
+  1042_AK47_AUX_LegTurn
+  0020_Trot_000
+Texture ▸ Noise Texture
+Simulation ▸ Simulation
+Geometry ▸ Write ▸ Set Position
+Utilities ▸ Vector ▸ Vector Math
+Mesh ▸ Operations ▸ Subdivide Mesh
+Input ▸ Scene ▸ Scene Time
+Input ▸ Constant ▸ Value
+Input ▸ Scene ▸ Object Info
+Geometry ▸ Read ▸ Position
+Input ▸ Scene ▸ Self Object
+Utilities ▸ Math ▸ Math
+Mesh ▸ Operations ▸ Extrude Mesh
+Input ▸ Constant ▸ Vector
+Utilities ▸ Color ▸ Color Ramp
+Generate ▸ Skin
+   OutLine
+   White
+   Material.001
+   BLu
+   Material.005
+   Grey
+ 0 BLu.001
+Input ▸ RGB
+   Collection
+Texture ▸ Voronoi Texture
+Converter ▸ Math
+Color ▸ Mix Color
+Vector ▸ Mapping
+Add ▸ Camera
+Input ▸ Camera Data
+Input ▸ Texture Coordinate
+Texture ▸ Image Texture
+Converter ▸ Separate Color

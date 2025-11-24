@@ -19,7 +19,7 @@ Rectangle {
     AnimatedImage {
         id: icon
 
-        source: mouseArea.pressed ? "root:modules/bar/iconPress.gif" : mouseHover.hovered ? "root:modules/bar/iconHover.gif" : "root:modules/bar/icon.gif"
+        source: mouseArea.pressed ? "root:modules/bar/images/iconPress.gif" : mouseHover.hovered ? "root:modules/bar/images/iconHover.gif" : "root:modules/bar/images/icon.gif"
         width: width_size
         height: 28
         
@@ -45,8 +45,7 @@ Rectangle {
         anchors.left: parent.left
         anchors.top: parent.top
         anchors.bottom: parent.bottom
-        anchors.leftMargin: 1
-        anchors.topMargin: 1
-        anchors.bottomMargin: 1
+        
+
     }
 }

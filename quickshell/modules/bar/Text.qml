@@ -6,7 +6,7 @@ import Quickshell.Hyprland
 
 Rectangle {
 
-    implicitWidth: 84 // 66
+    implicitWidth: text.implicitWidth + 12 // 66
 
     anchors {
         top: parent.top
@@ -14,14 +14,16 @@ Rectangle {
     }
 
     color: "transparent"
+    
     Text {
-        
+        id: text
+
         anchors.centerIn: parent
 
         font.family: "JetBrainsMono"
 
-        text: "| RouCvb |"
-        color: "#fff"
+        text: "| RoverCube |"
+        color: "#fafafa"
     }
 
 }

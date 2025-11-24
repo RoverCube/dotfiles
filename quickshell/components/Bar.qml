@@ -10,6 +10,8 @@ import "../modules/bar" as BarMod
 PanelWindow {
     id: panel
 
+    property string border_color: "#505050"
+
     anchors {
         top: true
         right: true
@@ -33,7 +35,7 @@ PanelWindow {
         }
         color: '#0c0c0c'
         radius: 0
-        border.color: "#505050"
+        border.color: border_color
         border.width: 1
     
         width: rowRowLeft.implicitWidth
@@ -50,7 +52,7 @@ PanelWindow {
             
         }
     }
-    //BarMod.Music {}
+    
     // Center panel
     Rectangle {
         id: centerPanel
@@ -62,7 +64,7 @@ PanelWindow {
         }
         color: '#0c0c0c'
         radius: 0
-        border.color: "#505050"
+        border.color: border_color
         border.width: 1
     
         width: rowRowCenter.implicitWidth
@@ -73,9 +75,9 @@ PanelWindow {
             anchors.fill: parent
             spacing: 0
             
-            BarMod.Icon {}
-            BarMod.Workspaces {}
-            BarMod.Text {}
+            //BarMod.Musicdisk {}
+            BarMod.Music {}
+            BarMod.Time {}
             
         }
     }
@@ -91,7 +93,7 @@ PanelWindow {
         }
         color: '#0c0c0c'
         radius: 0
-        border.color: "#505050"
+        border.color: border_color
         border.width: 1
     
         width: rowRowRight.implicitWidth
@@ -102,9 +104,8 @@ PanelWindow {
             anchors.fill: parent
             spacing: 0
             
-            BarMod.Icon {}
-            BarMod.Workspaces {}
-            BarMod.Text {}
+            BarMod.Tray {}
+            BarMod.Power {}
             
         }
     }

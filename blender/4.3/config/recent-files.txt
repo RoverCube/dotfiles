@@ -1,15 +1,20 @@
-/home/rovercube/untitled.blend1
-/home/rovercube/keys.blend
+/home/rovercube/Downloads/Software/blender 4.3.2/4.3/scripts/startup/bl_app_templates_system/Rover's_Default/startup.blend
+/home/rovercube/ImageShader.blend
+/home/rovercube/Desktop/Burning Soul/Consepts/fire-shader.blend
+/home/rovercube/Desktop/Burning Soul/CrazyLines.blend
+/home/rovercube/Desktop/Movie Stuff/untitled.blend11
+/home/rovercube/Desktop/Movie Stuff/untitled.blend1
+/mnt/win-hdd/stuff/Sky real.blend
+/mnt/win-hdd/stuff/sky.blend
+/mnt/win-hdd/stuff/cube.blend1
+/mnt/win-hdd/stuff/cube.blend
+/mnt/win-hdd/New folder/Models (1)/Blender Stuff/untitledsaf.blend
+/mnt/win-hdd/New folder/Models (1)/Blender Stuff/Cum.blend1
+/mnt/win-hdd/New folder/Manga/Rover.blend
+/mnt/win-hdd/New folder/untitled.blend
+/mnt/win-hdd/Blender Lib/Outline_Modifier_1_0.blend
+/mnt/win-hdd/arch/untitled (1).blend
+/mnt/win-hdd/arch/untitled.blend
 /home/rovercube/untitled.blend
-/home/rovercube/keys2.blend
-/mnt/rogerio/Elastic.blend
-/home/rovercube/Desktop/pezzy bike.blend
-/home/rovercube/Desktop/bike.blend
-/mnt/rogerio/bxace video.blend
-/home/rovercube/Desktop/0.blend
-/home/rovercube/FvF - 3d Characters/Cat/Character_Cat.blend
-/home/rovercube/FvF - 3d Characters/Woodpecker/Character_Woodpecker.blend
-/mnt/win-hdd/Clooles Chaos/Puffer 3D arch/blend.blend
-/home/rovercube/Desktop/Burning Soul/rover.blend
-/home/rovercube/zero.blend
-/mnt/rogerio/Elastic.blend1
+/home/rovercube/trabalho.blend
+/home/rovercube/thang.blend
