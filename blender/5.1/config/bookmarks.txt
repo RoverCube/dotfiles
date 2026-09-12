@@ -1,0 +1,13 @@
+[Bookmarks]
+[Recent]
+!Home
+/home/rovercube/
+/home/rovercube/Images/Capturas de tela/
+/usr/share/fonts/TTF/
+/usr/share/fonts/
+/home/rovercube/Software/blender 5.1.1/5.1/datafiles/studiolights/world/
+/run/media/rovercube/PenDriveOsmar/LPC Blender stuff/Cristian/
+/home/rovercube/Wallpapers/
+/home/rovercube/Projects/Pitufos/Player/Characters/Diuk/Model/
+/run/media/rovercube/PenDriveOsmar/LPC Blender stuff/Kaua/
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/

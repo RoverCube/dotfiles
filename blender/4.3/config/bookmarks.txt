@@ -1,0 +1,15 @@
+[Bookmarks]
+/home/rovercube/Software/Blender 4.3.2/4.3/datafiles/studiolights/world/
+[Recent]
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Maps/
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Assets/Weapons/Katana/
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Assets/Weapons/Pistol/
+!Home
+/home/rovercube/
+/home/rovercube/Projects/
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Assets/Models/
+!Pictures
+/home/rovercube/Imagens/
+/tmp/
+/usr/share/fonts/undefined-medium/
+/home/rovercube/rovcub/

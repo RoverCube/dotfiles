@@ -1,0 +1,132 @@
+   Sword
+   FaceScreem.png
+   Glasses
+  Sequencer Compositor Nodes
+Filter ▸ Glare ▸ Fog Glow
+repo1 28 4 26.mp4
+Color ▸ Mix Color ▸ Mix
+Alpha Convert ▸ Image
+Utilities ▸ Math ▸ Math ▸ Add
+Color ▸ Separate Color
+Color ▸ Mix Color ▸ Add
+Color ▸ Mix Color ▸ Multiply
+Utilities ▸ Math ▸ Math ▸ Multiply
+Generate ▸ Subdivision Surface
+Color ▸ Combine Color
+Generate ▸ Multiresolution
+Texture ▸ Voronoi Texture
+Utilities ▸ Math ▸ Mix
+Displacement ▸ Bump
+ 0 Half
+  Scene
+   VId
+   Blank
+   Border
+Mesh ▸ Cube
+Shader ▸ Emission
+ 0 W
+ 0 P
+ 0 B
+ 0 R
+ 0 G
+   W
+ 0 Material.005
+Color ▸ Mix Color ▸ Color
+   PLastic
+   Alvin
+   Esquilo
+IKFK
+Add ▸ Armature
+   Armature
+SwitchHand.R
+Color ▸ Mix Color ▸ Difference
+ 0 Clothes.001
+Shader ▸ Principled BSDF
+   Untitled
+   Skin
+ 0 Eyes
+Color ▸ RGB to BW
+Input ▸ Color
+  WalkBack
+  Idle
+0 Crouch.001
+F Uncrouch
+  RESET
+F WalkFront
+F WalkBack
+0 Jump
+  JumpSquat
+F Crouch
+0 CrouchIdle
+0 RESET
+F JumpSquat
+Generate ▸ Solidify
+   Clothes
+0 SlideIdle
+F Jump
+F Slide
+Image ▸ Empty Image
+Metaball ▸ Capsule
+   Material.003
+   Material.001
+   Material.002
+Deform ▸ Shrinkwrap
+F Idle
+Input ▸ Texture Coordinate
+Utilities ▸ Vector ▸ Separate XYZ
+Color ▸ Mix Color ▸ Divide
+Utilities ▸ Math ▸ Math ▸ Divide
+Utilities ▸ Vector ▸ Mix Vector
+Utilities ▸ Vector ▸ Vector Math
+Color ▸ Mix Color ▸ Value
+Texture ▸ Gradient Texture
+Utilities ▸ Math ▸ Map Range
+Input ▸ Value
+Utilities ▸ Vector ▸ Combine XYZ
+Math ▸ Add
+Color ▸ Mix Color ▸ Hue
+Color ▸ Hue/Saturation/Value
+Color ▸ Color Ramp
+Math ▸ Multiply Add
+Empty ▸ Circle
+Deform ▸ Displace
+  Plane.009
+  Plane.012
+Shader ▸ Diffuse BSDF
+Color ▸ Shader to RGB
+Generate ▸ Array
+   Map
+   Bake
+   Tile1
+   Tile2
+Open Recent ▸ diuk.blend
+Texture ▸ Environment Texture
+bevel_weight_edge
+Generate ▸ Boolean
+Generate ▸ Bevel
+Generate ▸ Skin
+ 0 Material.001
+Input ▸ Fresnel
+Utilities ▸ Math ▸ Math ▸ Greater Than
+Input ▸ Layer Weight
+Add ▸ Camera
+Shader ▸ Mix Shader
+Shader ▸ Translucent BSDF
+Shader ▸ Transparent BSDF
+Input ▸ Geometry ▸ Backfacing
+Utilities ▸ Math ▸ Math
+Generate ▸ Wireframe
+Add ▸ Text
+Image ▸ Reference...
+ 0 Material
+Color ▸ Mix Color
+Texture ▸ Image Texture
+   Colors
+   Material
+   GuideRed
+   GuideBlue
+Generate ▸ Decimate
+
+   GuideBlack
+   GuideWhite
+Generate ▸ Mirror

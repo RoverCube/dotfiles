@@ -1,0 +1,84 @@
+/home/rovercube/pitufos cristian1.blend
+/home/rovercube/pitufos cristian.blend
+/run/media/rovercube/PenDriveOsmar/LPC Blender stuff/Kaua/kaua_model14.blend@
+/run/media/rovercube/PenDriveOsmar/LPC Blender stuff/Kaua/kaua_model11.blend
+/run/media/rovercube/PenDriveOsmar/LPC Blender stuff/Kaua/kaua_model12.blend
+/run/media/rovercube/PenDriveOsmar/LPC Blender stuff/Kaua/kaua_model13.blend
+/home/rovercube/pitufos kaua.blend
+/home/rovercube/pitufos kauan.blend
+/home/rovercube/Projects/Pitufos/Player/Characters/Diuk/Model/diuk.blend
+/home/rovercube/bxace.blend
+/home/rovercube/escola_mapa.blend
+/home/rovercube/patio.blend
+/mnt/Desktop/Models/Blender Stuff/Adjustable Mannequin v1.1/Adjustable Mannequin v1.1.blend
+/mnt/Desktop/Models/Blender Stuff/Adjustable Mannequin v1.1/Adjustable Mannequin Examples.blend
+/mnt/Desktop/Models/RoomBg.blend
+/mnt/Desktop/Models/Kurt Cocane Droid/untitled - Copia.blend
+/mnt/Desktop/Models/Kurt Cocane Droid/untitled.blend
+/home/rovercube/Untitled1.blend
+/home/rovercube/Projects/Pitufos/Player/Characters/Diuk/Model/diuk1.blend
+/run/media/rovercube/PenDriveOsmar/LPC Blender stuff/Kaua/kaua_model13.blend1
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/kaua_model14.blend
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/kaua_model13.blend
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/kaua_model13.blend1
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/kaua_model11.blend
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/kaua_model10.blend
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/kaua_model6.blend
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/Kaua/kaua_model5.blend
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/kaua/kaua_model5.blend
+/run/media/rovercube/PENDRIVE/LPC Blender stuff/kaua/kaua_model5.blend1
+/home/rovercube/Los Pitufos Combat/assets/models/characters/kaua/kaua_model5.blend
+/home/rovercube/Los Pitufos Combat/assets/models/characters/kaua/kaua_model4.blend
+/home/rovercube/Los Pitufos Combat/assets/models/characters/kaua/kaua_model3.blend
+/home/rovercube/Los Pitufos Combat/assets/models/characters/kaua/kaua_model.blend
+/home/rovercube/Los Pitufos Combat/assets/models/characters/kaua/kaua_model2.blend
+/home/rovercube/Los Pitufos Combat/assets/models/characters/kaua/kaua_model1.blend
+/home/rovercube/Los Pitufos Combat/assets/models/characters/kaua/kaua_model.blend1
+/home/rovercube/curriculo.blend
+/home/rovercube/curriculo.blend1
+/home/rovercube/3A map.blend
+/home/rovercube/Projects/ThirdA/Player/Characters/Diuk/Model/diuk.blend
+/home/rovercube/Projects/ThirdA/Player/Characters/Diuk/Model/diuk3.blend
+/home/rovercube/Projects/ThirdA/Player/Characters/Cristian/Model/cristian.blend
+/run/media/rovercube/Linux Home/home-current/rovcub/rov.blend
+/home/rovercube/ThirdA/Player/Characters/Diuk/Model/diuk.blend
+/home/rovercube/Mayhem/Characters/EDroid/mayhemdorid.blend
+/tmp/ark-kHtNan/The Cartoon Knight_free/The Cartoon Knight.blend
+/home/rovercube/ThirdA/Player/Characters/Esquilo/Model/Esquilo.blend
+/home/rovercube/fuckme@json.blend
+/home/rovercube/36470_autosave.blend
+/tmp/36470_autosave.blend
+/home/rovercube/cloo character select.blend
+/home/rovercube/repo2.blend
+/home/rovercube/repos2.blend
+/tmp/10325_autosave.blend
+/home/rovercube/asd.blend
+/home/rovercube/repo1.blend
+/home/rovercube/Untitled.blend
+/run/media/rovercube/e8867115-333b-4516-a4aa-a66788bac79f/home/osmar/Videos/repo1.blend
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/Elastic/Elastic.blend
+/home/rovercube/Mayhem/Characters/BPuffer/bpuffer_model.blend
+/home/rovercube/Software/blender 5.1.1/5.1/scripts/startup/bl_app_templates_system/Video_Editing/startup.blend
+/home/rovercube/Software/Blender 4.3.2/4.3/scripts/startup/bl_app_templates_system/Video_Editing/startup.blend
+/home/rovercube/repovid.blend
+/run/media/rovercube/Linux Home/home-current/mayhemdorid.blend
+/home/rovercube/Mayhem/Weapons/Melle/Hammer/hammer_model.blend
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Assets/Weapons/Katana/katana2.blend
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Assets/Weapons/Katana/katana.blend
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Maps/test-hub.blend
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Maps/test.blend
+/home/rovercube/mayhemdorid.blend
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Assets/Weapons/Pistol/pistol.blend
+/tmp/ark-sgmWEX/Weapons/FvF_Weapons.blend
+/home/rovercube/sword-cloo.blend
+/tmp/katana_6355_autosave.blend
+/tmp/katana_6665_autosave.blend
+/tmp/katana_10798_autosave.blend
+/home/rovercube/Projects/Clooles Ultimate Mayhem/Rogerio/CU/Assets/Weapons/Katana/katana.blend1
+/home/rovercube/rovcub/rov.blend
+/run/media/rovercube/Win-Hdd/Clooles Chaos/Clooles/Cloo/Assests/3D Models/Dummy/dummy.blend
+/home/rovercube/yup.blend
+/home/rovercube/ed.blend
+/home/rovercube/ClooEdHeadPhones.blend1
+/home/rovercube/cloo 2 years.blend
+/home/rovercube/sex.blend

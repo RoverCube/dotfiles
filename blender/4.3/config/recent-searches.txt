@@ -1,0 +1,434 @@
+Deform ▸ Armature
+   Sprite-0001.png
+   Material.006
+Utilities ▸ Vector ▸ Vector Curves
+Mesh ▸ Operations ▸ Mesh to Points
+Group ▸ Toon Shader
+  Area
+Geometry ▸ Operations ▸ Separate Geometry
+Output ▸ Group Output
+Geometry ▸ Read ▸ Normal
+Mesh ▸ Operations ▸ Split Edges
+Capture Attribute ▸ Geometry
+Vector Curves ▸ Fac
+Utilities ▸ Matrix ▸ Project Point
+Geometry ▸ Sample ▸ Geometry Proximity
+Texture ▸ Checker Texture
+Utilities ▸ Math ▸ Float Curve
+   HEad
+Deform ▸ Cast
+Point ▸ Distribute Points on Faces
+Geometry ▸ Operations ▸ Duplicate Elements
+Mesh ▸ Primitives ▸ Mesh Line
+Mesh ▸ Primitives ▸ Mesh Circle
+Geometry ▸ Operations ▸ Delete Geometry
+Attribute ▸ Capture Attribute
+Vector Math ▸ Add
+  Fire
+  Geometry Nodes.004
+Point ▸ Points to Volume
+Converter ▸ Clamp
+   Hair
+ 0 Glasses
+   Hoodie
+ 0 Texture
+   Texture
+Generate ▸ Decimate
+Deform ▸ Smooth
+Grease Pencil ▸ Scene Line Art
+  LineStyle
+ 0 Material.003
+Add ▸ Adjustment Layer
+  Scene.001
+Map Range ▸ From Max
+   test image
+Group ▸ FireUV
+Input ▸ Particle Info
+Layout ▸ Frame
+Converter ▸ Wavelength
+Vector Rotate ▸ Vector
+Texture ▸ Multiple Images
+Texture ▸ Magic Texture
+   Consepts.png
+   sunrise.exr
+   Pommel
+Input ▸ Layer Weight
+Empty ▸ Arrows
+Layer.001
+Layer
+   SPommel.png
+   WPommel 
+  Controlls
+Arm Ball
+Arm Lenght
+FK.IK.controller
+F1.AB
+F1.Curl
+F2.FL
+F3.FL
+F4.FL
+F1.AB.001
+F2.AB.001
+F2.AB
+F3.AB
+F4.AB
+F1.AB.L
+F1.FL.L
+F1.FL.R
+F2.FL.R
+F3.FL.R
+F4.FL.R
+F4.AB.L
+F3.AB.R
+F4.AB.R
+F2.AB.R
+F1.AB.R
+Armature ▸ Rigify Meta-Rigs ▸ Human
+DEF.UpperBody2.001
+  Armatu.001
+S.UpperArm
+S.ForeArm
+S.StraightFingers
+S.Hand
+S.Thumb
+S.ForeArm.R
+S.Hand.R
+S.Fingers.R
+S.Thumb.R
+S.Hips
+S.Thigh.L
+S.Thigh.R
+S.LowerChest
+S.Neck
+S.Head
+S.UpperChest
+S.UpperArm.L
+S.UpperArm.R
+S.Calf.L
+S.Foot.L
+S.Calf.R
+S.Foot.R
+  BonePT
+  Arms - Default.001
+  BonePT.001
+DEF.Finger.R.07
+  Armature.002
+  Mannequin V0.002
+S.Hips.001
+S.Leg1.L.001
+S.Leg1.R.001
+  BoneShape
+Shader ▸ Glass BSDF
+Group ▸ ClooGlassShader
+Group ▸ ClooDifuseShader
+   Metal-Dark
+   Tire_Rubber
+Vector ▸ Normal
+Mix Shader ▸ Fac
+   tire.png
+   Glass
+   Out
+   Metal-Light
+   Metal
+Utilities ▸ Color ▸ Separate Color
+Utilities ▸ Random Value
+Utilities ▸ Color ▸ Mix Color
+Curve ▸ Operations ▸ Fill Curve
+Curve ▸ Write ▸ Set Curve Radius
+ 0 Core
+Point ▸ Distribute Points in Volume
+Mesh ▸ Operations ▸ Mesh to Volume
+Group ▸ Group Output
+Point ▸ Points to Curves
+Curve ▸ Primitives ▸ Curve Line
+Attribute ▸ Domain Size
+Curve ▸ Operations ▸ Subdivide Curve
+Point ▸ Points
+Vector Math ▸ Distance
+0 Geometry Nodes
+Curve ▸ Path
+Mesh ▸ Operations ▸ Flip Faces
+Armature ▸ Rigify Meta-Rigs ▸ Animals ▸ Shark
+  Vesel
+Instances ▸ Instance Transform
+Utilities ▸ Vector ▸ Vector Rotate
+Utilities ▸ Rotation ▸ Align Rotation to Vector
+Input ▸ Constant ▸ Rotation
+Curve ▸ Read ▸ Spline Resolution
+  A
+  Core
+  SimpleOutline
+   Outline.001
+  Lines
+   Core
+  FaceCamera
+Filter ▸ Glare
+   Arms_A
+Bevel ▸ Radius
+Shader ▸ Metallic BSDF
+Vector ▸ Vector Rotate
+Group ▸ Shader
+Input ▸ Attribute
+Mesh ▸ UV ▸ UV Unwrap
+Face ▸sharp_face|Boolean
+Point ▸position|Vector
+Face Corner ▸UVMap|2D Vector
+ 0 Material.002
+   Outline
+Group ▸ Group Input
+Generate ▸ Remesh
+Physics ▸ Explode
+ 0 Material
+Group
+  Arms.002
+Deform ▸ Simple Deform
+Input ▸ Scene ▸ Active Camera
+Geometry ▸ Operations ▸ Transform Geometry
+Mesh ▸ Operations ▸ Scale Elements
+  CameraLayers
+   BLL
+ 0 BLL.002
+   BLL.002
+   Pupul
+ 0 BLL.003
+   BLL.001
+Armature ▸ Single Bone
+Deform ▸ Surface Deform
+Deform ▸ Shrinkwrap
+Input ▸ Geometry
+   RobotSkin Base Color
+   EyesExpresiones
+Input ▸ UV Map
+Texture ▸ Wave Texture
+   2025-10-17-163217_hyprshot.png
+   FaceScreem
+   ClankerSkin.png
+ 0 FuckAssGlassesGreen
+   FuckAssGlassesBlu
+ 0 FuckAssGlassesBlu
+   FuckAssGlassesGreen
+   RobotSkin
+   Green
+   RobotSkinNOtexture
+   Clothes.002
+IkFk
+  Cube
+  Circle
+PFingieControler
+HandToggle
+MFingieControler.L
+AFingieControler.L
+KFingieControler.L
+ThumbControler.L
+PFingieControler.R
+MFingieControler.R
+AFingieControler.R
+KFingieControler.R
+DEF-InnerArm.R.001
+   SexyClothing.png
+   T_Cat_Base_OM.png
+   T_SkeletonTexture_AL.png.001
+ F T_Cat_Base_AL.png
+   FaceScreem.png
+   EyesExpresiones.png.001
+  Plane
+Eyes
+  Armature
+Mouth
+Group ▸ SickCloo
+   SwordB
+   Blue
+   SwordA
+   HumanSkin
+   Sword
+   Untitled.002
+  Icosphere
+  Text.001
+Geometry ▸ Join Geometry
+  JetBrains Mono ExtraBold
+  3
+Utilities ▸ Math ▸ Boolean Math
+Input ▸ Scene ▸ Collection Info
+Instances ▸ Instance on Points
+Mesh ▸ Primitives ▸ Cube
+0 Geometry Nodes.001
+   TEXt
+Mesh ▸ Primitives ▸ Grid
+Curve ▸ Operations ▸ Merge Layers
+Geometry ▸ Sample ▸ Sample Index
+Geometry ▸ Read ▸ ID
+Attribute ▸ Store Named Attribute
+SEX
+Point ▸SEX|Vector
+Group ▸ Geometry Nodes
+  Geometry Nodes.002
+Geometry ▸ Operations ▸ Merge by Distance
+Geometry ▸ Read ▸ Index
+Shader ▸ Translucent BSDF
+   Material.002
+  Text
+  R3
+  Inside
+  1.25x1-R1-C
+Input ▸ Constant ▸ Boolean
+Mesh ▸ Operations ▸ Mesh Boolean
+Mesh ▸ Operations ▸ Triangulate
+  1x1-R4.001
+  Text-R3
+  Text-R2
+  Text-R1
+ 0 Top
+   BLu.001
+Grease Pencil ▸ Empty
+Generate ▸ Array
+   bg
+Filter ▸ Kuwahara
+Group ▸ Theng
+   Material.004
+F 0000_REST_POSE
+  0024_Trot_180
+  0026_Trot_270
+  AUX_AK47_AimUpAdditive
+  AUX_AK47_AimDownAdditive
+  1042_AK47_AUX_TorsoTurn
+  1042_AK47_AUX_RootCounterTurn
+  1042_AK47_AUX_LegTurn
+  0020_Trot_000
+Simulation ▸ Simulation
+Utilities ▸ Vector ▸ Vector Math
+Mesh ▸ Operations ▸ Subdivide Mesh
+Input ▸ Scene ▸ Scene Time
+Input ▸ Scene ▸ Object Info
+Geometry ▸ Read ▸ Position
+Input ▸ Scene ▸ Self Object
+Input ▸ Constant ▸ Vector
+Utilities ▸ Color ▸ Color Ramp
+   OutLine
+   White
+   BLu
+   Material.005
+   Grey
+ 0 BLu.001
+   Collection
+Texture ▸ Voronoi Texture
+Empty ▸ Sphere
+Mesh ▸ UV Sphere
+   Untitled.003.png
+  Camera
+Light ▸ Area
+   layer 0.png
+Output ▸ Material Output
+Shader ▸ Glossy BSDF
+Group ▸ NodeGroup.001
+Texture ▸ Brick Texture
+Light ▸ Sun
+Converter ▸ Combine Color
+Converter ▸ Map Range
+Generate ▸ Wireframe
+Mesh ▸ Plane
+ 0 Normal
+   Normal.001
+Output ▸ AOV Output
+Input ▸ Ambient Occlusion
+Reroute
+Converter ▸ RGB to BW
+Shader ▸ Toon BSDF
+   Albedo
+   A
+Color ▸ Hue/Saturation/Value
+   m_3cde70e5-719a-5ddb-23f4-5bd4555e12f7
+   DChest
+Volume ▸ Empty
+Vector ▸ Vector Transform
+   Black
+Empty ▸ Cube
+Texture ▸ Environment Texture
+Empty ▸ Image
+Mesh ▸ Cube
+Generate ▸ Bevel
+ 0 Material.001
+ F star_06.jpg
+   painting texture6.png
+   among us.png
+Light ▸ Point
+   Material.003
+Material Output ▸ Surface
+Input ▸ Fresnel
+Group ▸ RimLight
+Group ▸ NodeGroup
+Grease Pencil ▸ Monkey
+   Skin
+Shader ▸ Diffuse BSDF
+Converter ▸ Shader to RGB
+   Test
+  Scene
+  sda
+Shader ▸ Principled BSDF
+Vector ▸ Mapping
+Color ▸ Invert Color
+Input ▸ Value
+Converter ▸ Color Ramp
+Curve ▸ Primitives ▸ Curve Circle
+Instances ▸ Instance Scale
+Mesh ▸ Monkey
+Mesh ▸ Operations ▸ Extrude Mesh
+Shader ▸ Emission
+Output ▸ World Output
+Material ▸ Set Material
+Texture ▸ Gradient Texture
+Deform ▸ Displace
+Geometry ▸ Write ▸ Set Position
+Texture ▸ Noise Texture
+Utilities ▸ Vector ▸ Separate XYZ
+  Geometry Nodes.001
+Generate ▸ Subdivision Surface
+Geometry ▸ Read ▸ Named Attribute
+Point ▸Group|Float
+   FWRound
+  Geometry Nodes
+   FGrey
+Add ▸ Text
+   FW
+   Material
+   Clothes
+
+Edit ▸ Data Transfer
+  Arms
+Image ▸ Reference
+Deform ▸ Lattice
+   +.jpg
+   a.001
+Converter ▸ Separate Color
+Converter ▸ Mix
+   Untitled.001
+Color ▸ Mix Color
+Converter ▸ Vector Math
+Input ▸ Texture Coordinate
+Input ▸ Camera Data
+Converter ▸ Separate XYZ
+Converter ▸ Combine XYZ
+Converter ▸ Math
+   Render Result
+Input ▸ RGB
+Shader ▸ Mix Shader
+Shader ▸ Transparent BSDF
+Converter ▸ Blackbody
+Add ▸ Camera
+   albedo
+Generate ▸ Boolean
+Add ▸ Lattice
+Generate ▸ Skin
+Mesh ▸ Operations ▸ Mesh to Curve
+Curve ▸ Operations ▸ Curve to Mesh
+Curve ▸ Primitives ▸ Bézier Segment
+Input ▸ Constant ▸ Value
+Utilities ▸ Math ▸ Math
+Utilities ▸ Vector ▸ Combine XYZ
+   Untitled
+   Material.001
+   albedo.png.002
+   albedo.png.001
+   albedo.png
+Generate ▸ Mirror
+Texture ▸ Image Texture
+Generate ▸ Solidify

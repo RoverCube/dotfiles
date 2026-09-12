@@ -1,0 +1,10 @@
+{
+    "always_show_zero_weights": true,
+    "always_auto_normalize": true,
+    "always_multipaint": true,
+    "always_xray": true,
+    "auto_clean_weights": true,
+    "global_front_faces_only": true,
+    "global_accumulate": false,
+    "global_falloff_shape_sphere": false
+}
